@@ -27,7 +27,7 @@ Instructions on setting up:
 Core function:
 * The dashboard can send events to the Android Phone.
 * The Android Phone can be interacted with and will send responses to the dashboard.
-* They communicate via vibrations.
+* 2-way communication via vibrations.
 * Different vibration patterns are mapped to different meaning.
 
 Directional haptics:
